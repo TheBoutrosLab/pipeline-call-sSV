@@ -8,6 +8,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [9.1.1] - 2026-12-04
+
 ### Changed
 
 - Trigger Nextflow configuration tests with `pull_request` instead of `pull_request_target`
@@ -287,4 +289,5 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 [8.7.2]: https://github.com/TheBoutrosLab/pipeline-call-sSV/compare/v8.7.1...v8.7.2
 [9.0.0]: https://github.com/TheBoutrosLab/pipeline-call-sSV/compare/v8.7.2...v9.0.0
 [9.1.0]: https://github.com/TheBoutrosLab/pipeline-call-sSV/compare/v9.0.0...v9.1.0
-[unreleased]: https://github.com/TheBoutrosLab/pipeline-call-sSV/compare/v9.1.0...HEAD
+[9.1.1]: https://github.com/TheBoutrosLab/pipeline-call-sSV/compare/v9.1.0...v9.1.1
+[unreleased]: https://github.com/TheBoutrosLab/pipeline-call-sSV/compare/v9.1.1...HEAD
